@@ -11,11 +11,11 @@ export interface PropertyConverter {
 ```typescript
 class ValueConverter implements PropertyConverter{
    mask(value:any){
-       // your logic
+       // your logic for deserialization
    }
 
    unmask(value:any){
-       // your logic
+       // your logic for serialization
    }
 }
 ```
