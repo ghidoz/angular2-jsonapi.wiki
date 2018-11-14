@@ -19,3 +19,10 @@ class ValueConverter implements PropertyConverter{
    }
 }
 ```
+
+Converters can be used in @Attribute, @NestedAttribute and @JsonAttribute decorators like this:
+
+```typescript
+@Attribute({converter: new ValueConverter()}
+value:any;
+```
